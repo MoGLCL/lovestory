@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <defs><radialGradient id="seal" cx="30%" cy="20%" r="80%"><stop stop-color="#ff9daa"/><stop offset=".48" stop-color="#d4143a"/><stop offset="1" stop-color="#870021"/></radialGradient></defs>
+  <path fill="url(#seal)" d="M16 29C-10 12 6-3 16 7 26-3 42 12 16 29Z"/>
+</svg>
